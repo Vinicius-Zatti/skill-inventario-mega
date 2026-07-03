@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Inventário M.E.G.A. · Zatti Consultoria</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --noite:   #0D1F2D;
+  --petroleo:#1A3A52;
+  --ambar:   #C9882A;
+  --ambar-h: #B07720;
+  --ambar-bg:#FDF3E3;
+  --off:     #F5F0E8;
+  --texto:   #2C2C2C;
+  --medio:   #6B6B6B;
+  --borda:   #E0D8CC;
+  --branco:  #FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--off);color:var(--texto);min-height:100vh}
+.hdr{background:var(--noite);padding:18px 20px;display:flex;align-items:center;gap:14px}
+.hdr svg{width:44px;height:44px;flex-shrink:0}
+.hdr-zatti{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ambar)}
+.hdr-titulo{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--off)}
+
+.corpo{max-width:520px;margin:0 auto;padding:40px 20px 60px;text-align:center}
+.hero-wrap{width:100px;height:100px;background:var(--noite);border-radius:20px;padding:8px;margin:0 auto 24px;display:flex;align-items:center;justify-content:center}
+.hero-wrap svg{width:100%;height:100%}
+.hero-titulo{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--noite);margin-bottom:12px;line-height:1.25}
+.hero-sub{font-size:15px;color:var(--medio);line-height:1.6;margin-bottom:36px}
+
+.passos{background:var(--branco);border:1.5px solid var(--borda);border-radius:14px;padding:22px 20px;margin-bottom:28px;text-align:left}
+.passo{display:flex;gap:14px;padding:10px 0}
+.passo:not(:last-child){border-bottom:1px solid var(--borda)}
+.passo-num{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--ambar);flex-shrink:0;width:26px}
+.passo-txt{font-size:14px;color:var(--texto);line-height:1.55;padding-top:2px}
+.passo-txt strong{color:var(--noite)}
+
+.btn{display:block;width:100%;padding:16px;border-radius:12px;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;text-decoration:none;margin-bottom:12px}
+.btn-primario{background:var(--ambar);color:var(--noite)}
+.btn-primario:active{background:var(--ambar-h)}
+.btn-secundario{background:var(--branco);color:var(--noite);border:1.5px solid var(--noite)}
+
+.aviso{font-size:12px;color:var(--medio);margin-top:24px;line-height:1.5}
+
+.footer{padding:24px 20px;text-align:center;font-size:11px;color:#8AAABB;background:var(--noite)}
+.footer a{color:var(--ambar);text-decoration:none}
+</style>
+</head>
+<body>
+
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mega" viewBox="0 0 1200 1200">
+  <defs><style>
+    .r{fill:none;stroke:#C9882A;stroke-width:4}
+    .nf{fill:#1A3A52}.nb{fill:none;stroke:#C9882A;stroke-width:3.2}
+    .lt{fill:#F5F0E8;font-family:Georgia,serif;font-weight:700;font-size:92px;text-anchor:middle;dominant-baseline:central}
+    .lb{fill:#F5F0E8;font-family:Arial,sans-serif;font-weight:600;font-size:30px;text-anchor:middle;dominant-baseline:central}
+    .sl{fill:#C9882A;font-family:Arial,sans-serif;font-size:22px;text-anchor:middle;dominant-baseline:central}
+    .cm{fill:#C9882A;font-family:Arial,sans-serif;font-size:24px;text-anchor:middle;letter-spacing:6px}
+    .cn{fill:#F5F0E8;font-family:Georgia,serif;font-weight:700;font-size:62px;text-anchor:middle;dominant-baseline:central}
+    .cs{fill:#8AAABB;font-family:Arial,sans-serif;font-size:22px;text-anchor:middle}
+  </style></defs>
+  <ellipse cx="600" cy="600" rx="354" ry="354" class="r"/>
+  <circle cx="600" cy="248" r="142" class="nf"/><circle cx="600" cy="248" r="142" class="nb"/>
+  <text x="600" y="222" class="lt">E</text><text x="600" y="282" class="lb">Estrutura</text><text x="600" y="314" class="sl">Organização</text>
+  <circle cx="952" cy="600" r="142" class="nf"/><circle cx="952" cy="600" r="142" class="nb"/>
+  <text x="952" y="574" class="lt">G</text><text x="952" y="634" class="lb">Garante</text><text x="952" y="666" class="sl">Implementação</text>
+  <circle cx="600" cy="952" r="142" class="nf"/><circle cx="600" cy="952" r="142" class="nb"/>
+  <text x="600" y="926" class="lt">A</text><text x="600" y="986" class="lb">Acompanha</text><text x="600" y="1018" class="sl">Monitoramento</text>
+  <circle cx="248" cy="600" r="142" class="nf"/><circle cx="248" cy="600" r="142" class="nb"/>
+  <text x="248" y="574" class="lt">M</text><text x="248" y="634" class="lb">Mapeia</text><text x="248" y="666" class="sl">Diagnóstico</text>
+  <text x="600" y="556" class="cm">MÉTODO</text>
+  <text x="600" y="610" class="cn">M.E.G.A.</text>
+  <text x="600" y="656" class="cs">Gestão Implementada</text>
+</symbol>
+</svg>
+
+<div class="hdr">
+  <svg><use href="#mega"/></svg>
+  <div>
+    <div class="hdr-zatti">Zatti Consultoria</div>
+    <div class="hdr-titulo">Inventário M.E.G.A.</div>
+  </div>
+</div>
+
+<div class="corpo">
+  <div class="hero-wrap"><svg><use href="#mega"/></svg></div>
+  <div class="hero-titulo">Sua ferramenta de estoque está aqui</div>
+  <p class="hero-sub">Baixe os dois arquivos abaixo. O Claude cuida do resto: monta seu cadastro de produtos a partir de fotos de nota fiscal e cria sua página de contagem de estoque pelo celular.</p>
+
+  <a class="btn btn-primario" href="skill-inventario-mega.zip" download>Baixar a Skill (.zip)</a>
+  <a class="btn btn-secundario" href="guia-ativacao-inventario-mega.md" download>Baixar o Guia de Ativação</a>
+
+  <div class="passos">
+    <div class="passo">
+      <div class="passo-num">1</div>
+      <div class="passo-txt">Baixe os <strong>dois arquivos</strong> acima no seu celular ou computador.</div>
+    </div>
+    <div class="passo">
+      <div class="passo-num">2</div>
+      <div class="passo-txt">Abra o <strong>claude.ai</strong> (crie uma conta grátis se ainda não tiver) e comece uma <strong>conversa nova</strong>.</div>
+    </div>
+    <div class="passo">
+      <div class="passo-num">3</div>
+      <div class="passo-txt">Suba os <strong>dois arquivos juntos</strong> nessa conversa e mande "oi". O Guia de Ativação assume e te leva passo a passo até a ferramenta pronta.</div>
+    </div>
+  </div>
+
+  <p class="aviso">Dúvida em qualquer etapa? Chama no WhatsApp: (11) 96389-8411.</p>
+</div>
+
+<div class="footer">
+  Zatti Consultoria · Método M.E.G.A. · <a href="https://instagram.com/vinicius.zatti">@vinicius.zatti</a>
+</div>
+
+</body>
+</html>
